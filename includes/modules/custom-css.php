@@ -16,7 +16,7 @@ function wptb_login_css() {
 	$css = wptb_get_option( 'custom-css-login-content' );
 	?>
 	<style type="text/css">
-		<?php echo $css;?>
+		<?php echo $css; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Admin-provided CSS (plugin settings capability). ?>
 	</style>
 	<?php
 }
@@ -31,7 +31,7 @@ function wptb_admin_css() {
 	$css = wptb_get_option( 'custom-css-admin-content' );
 	?>
 	<style type="text/css">
-		<?php echo $css;?>
+		<?php echo $css; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Admin-provided CSS (plugin settings capability). ?>
 	</style>
 	<?php
 }
@@ -46,7 +46,7 @@ function wptb_site_css() {
 	$css = wptb_get_option( 'custom-css-site-content' );
 	?>
 	<style type="text/css">
-		<?php echo $css;?>
+		<?php echo $css; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Admin-provided CSS (plugin settings capability). ?>
 	</style>
 	<?php
 }

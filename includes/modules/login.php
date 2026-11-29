@@ -43,12 +43,12 @@ class WPTB_Login {
 		<style type="text/css">
 			.login h1 a {
 				background-image: url("<?php echo  esc_url_raw($this->login_logo['url']); ?>");
-				background-size: <?php echo $width; ?> <?php echo $height; ?>;
+				background-size: <?php echo esc_attr( $width ); ?> <?php echo esc_attr( $height ); ?>;
 				background-position: top center;
 				background-repeat: no-repeat;
-				height: <?php echo $height; ?>;
+				height: <?php echo esc_attr( $height ); ?>;
 				text-decoration: none;
-				width: <?php echo $width; ?>;
+				width: <?php echo esc_attr( $width ); ?>;
 				overflow: hidden;
 				display: block;
 			}

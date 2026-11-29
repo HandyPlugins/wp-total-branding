@@ -24,7 +24,7 @@ function wptb_render_global_header() {
 	$header_content = trim( wptb_get_option( 'global-content-header' ) );
 
 	if ( ! empty( $header_content ) ) {
-		echo '<div id="wptb_global_header">' . stripslashes( $header_content ) . '</div>';
+		echo '<div id="wptb_global_header">' . stripslashes( $header_content ) . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Admin-provided HTML, meant for tracking codes and embeds.
 	}
 }
 
@@ -57,7 +57,7 @@ function wptb_render_global_content() {
 	}
 
 	if ( ! empty( $footer_content ) ) {
-		echo '<div id="wptb_global_footer">' . stripslashes( $footer_content ) . '</div>';
+		echo '<div id="wptb_global_footer">' . stripslashes( $footer_content ) . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Admin-provided HTML, meant for tracking codes and embeds.
 	}
 
 }

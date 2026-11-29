@@ -50,7 +50,7 @@ function no_wp_logo_admin_bar_remove() {
 	<style type="text/css">
 		#wpadminbar #wp-admin-bar-wp-logo > .ab-item .ab-icon:before {
 			color: transparent;
-			background: url(<?php echo $custom_logo['url'];?>) no-repeat scroll 0 0 / 100% auto;
+			background: url(<?php echo esc_url_raw( $custom_logo['url'] ); ?>) no-repeat scroll 0 0 / 100% auto;
 		}
 	</style>
 	<?php
