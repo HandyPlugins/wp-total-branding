@@ -3,6 +3,10 @@
  * ReduxFramework Config File
  * For full documentation, please visit: http://docs.reduxframework.com/
  */
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // Exit if accessed directly.
+}
+
 if ( ! class_exists( 'Redux' ) ) {
 	return;
 }

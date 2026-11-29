@@ -1,4 +1,8 @@
 <?php
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // Exit if accessed directly.
+}
 Redux::setSection( $opt_name, array(
 	'title'            => __( 'Custom CSS', 'wp-total-branding' ),
 	'id'               => 'custom-css',

@@ -1,4 +1,8 @@
 <?php
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // Exit if accessed directly.
+}
 // global header + footer contents
 
 if ( ! class_exists( 'Redux' ) ) {
