@@ -60,7 +60,7 @@ function wptb_get_the_generator( $gen, $type ) {
 			$gen = '<!-- generator="' . $generator_name . '" -->';
 			break;
 		case 'export':
-			$gen = '<!-- generator="' . $generator_name . '" created="' . date( 'Y-m-d H:i' ) . '" -->';
+			$gen = '<!-- generator="' . $generator_name . '" created="' . gmdate( 'Y-m-d H:i' ) . '" -->';
 			break;
 	}
 

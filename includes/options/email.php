@@ -36,7 +36,7 @@ Redux::setSection( $opt_name, array(
 		array(
 			'id'       => 'customemail-from-address',
 			'required' => array( 'custom-email-status', '=', '1' ),
-			'default' => 'wordpress@' . parse_url( home_url(), PHP_URL_HOST ),
+			'default' => 'wordpress@' . wp_parse_url( home_url(), PHP_URL_HOST ),
 			'validate' => 'email',
 			'type'     => 'text',
 			'title'    => 'From Address',

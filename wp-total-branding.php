@@ -163,7 +163,8 @@ function wptb_requirements_notice() {
 	<div id="message" class="error notice">
 		<p><strong><?php esc_html_e( 'Your site does not support WP Total Branding.', 'wp-total-branding' ); ?></strong></p>
 
-		<p><?php printf( esc_html__( 'Your site is currently running WordPress version %1$s, while WP Total Branding requires version %2$s or greater.', 'wp-total-branding' ), esc_html( get_bloginfo( 'version' ) ), WPTB_REQUIRED_WP_VERSION ); ?></p>
+		<?php /* translators: 1: current WordPress version, 2: required WordPress version */ ?>
+		<p><?php printf( esc_html__( 'Your site is currently running WordPress version %1$s, while WP Total Branding requires version %2$s or greater.', 'wp-total-branding' ), esc_html( get_bloginfo( 'version' ) ), esc_html( WPTB_REQUIRED_WP_VERSION ) ); ?></p>
 
 		<p><?php esc_html_e( 'Please update your WordPress or deactivate WP Total Branding.', 'wp-total-branding' ); ?></p>
 	</div>
