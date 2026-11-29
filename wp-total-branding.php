@@ -8,6 +8,8 @@
  * Requires PHP:      7.1
  * Author:            HandyPlugins
  * Author URI:        https://handyplugins.co
+ * License:           GPLv3
+ * License URI:       http://www.gnu.org/licenses/gpl-3.0.html
  * Text Domain:       wp-total-branding
  * Domain Path:       /languages
  *
