@@ -6,7 +6,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 $status = (bool) wptb_get_option( 'hide-wp-admin-bar-logo' );
 if ( true === $status ) { // hooked only when hiden
-	add_action( 'admin_init', 'wptb_maybe_remove_admin_bar_logo' );
+	add_action( 'add_admin_bar_menus', 'wptb_maybe_remove_admin_bar_logo' ); // Fires in admin and on the frontend, right after core adds its menus.
 
 	return;
 }
