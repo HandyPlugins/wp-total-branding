@@ -3,7 +3,7 @@ Contributors:      handyplugins, m_uysl
 Tags:              branding, custom-logo, admin menu, customize, white-label
 Requires at least: 5.2
 Tested up to:      7.2
-Stable tag:        1.3.3
+Stable tag:        1.4
 License:           GPLv3
 Requires PHP:      7.1
 License URI:       http://www.gnu.org/licenses/gpl-3.0.html
@@ -65,6 +65,14 @@ Yes, indeed! Enable plugin by activating network wide and visit `Network Admin >
 
 
 == Changelog ==
+
+= 1.4 (November 29, 2026) =
+- [Fixed] Every admin request (including Heartbeat) made a loopback HTTP request to check the default login logo.
+- [Fixed] "Hide WordPress Logos" did not hide the logo in the admin bar on the frontend.
+- [Fixed] Scripts in the global header content (e.g. tracking codes) did not run. The header is now printed right after `<body>` on themes that support `wp_body_open()`.
+- [Fixed] A custom generator name with "&" or quotes broke the Atom feed and the generator meta tag.
+- [Fixed] Plugin Check errors: direct access guards, license header, output escaping.
+- Tested with WP 7.2
 
 = 1.3.3 (April 16, 2026) =
 - Tested with WP 7.0
