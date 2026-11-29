@@ -1,6 +1,6 @@
 === WP Total Branding - Complete branding solution for WordPress ===
 Contributors:      handyplugins, m_uysl
-Tags:              branding, custom-logo, admin menu, customize, while-label
+Tags:              branding, custom-logo, admin menu, customize, white-label
 Requires at least: 5.2
 Tested up to:      7.1
 Stable tag:        1.3.3
