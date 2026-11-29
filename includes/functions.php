@@ -8,14 +8,8 @@
  * @return string|void
  */
 function wptb_default_login_logo() {
-	$response = wp_remote_head( admin_url() . 'images/wordpress-logo.svg' );
-
-	if ( ! is_wp_error( $response ) && isset( $response['response']['code'] ) && '200' == $response['response']['code'] ) {
-		return admin_url( 'images/wordpress-logo.svg' );
-	}
-
-	// fallback
-	return admin_url( 'images/wordpress-logo.png' );
+	// The SVG logo ships with core since 3.8, so no need to check for it with an HTTP request on every load.
+	return admin_url( 'images/wordpress-logo.svg' );
 }
 
 
